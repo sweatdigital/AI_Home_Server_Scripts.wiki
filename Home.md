@@ -1,0 +1,16 @@
+# **Welcome to the AI_Home_Server_Scripts wiki!**
+
+# Sweat Sweat-Digital
+Shaun joined the IT industry back in 2007, as a complete rookie. He moved from corporate accounting, due to his lifelong love for things that are powered by a button that displays a login prompt of some sort. He remembers well his first PC back in 1984 with this huge CRT monitor flashing at him, running Dos 3.0. The PC had a massive HDD of 256MB the biggest of its time. 
+
+Those days there was no internet at home. The fun part used to be exploring the DOS file system and finding hidden gems. Like in later versions of DOS; version 5.0 we used to play Gorillas a QBasic programming game. It was Brilliant entertainment in 1991. (Nickname: Shaun Sweat)
+
+## **Artificial Intelligence**
+AI is the hot topic since ChatGPT where launch to the public in 2022. It scared many people; inside and out side of Technology. It lead to headlines like "85 million people will be out of work over the next 10 years". However, a more positive outlook one should have with any new Technology is, how can use it be used to make workloads easier; can it open up new markets, with new career prospects. Shaun is all for AI, if it have a positive impact on the job market, hence why Sweat-Digital are using ChatGPT modules and others modules that can be run locally via applications like Ollama, PrivateGPT and more.
+
+A great read on the possible impact AI will have on daily lives,Micro and Macro Economy, affecting the growing security instability of our world. Read more [Situation-Awareness](https://situational-awareness.ai/wp-content/uploads/2024/06/situationalawareness.pdf)  
+
+## **OSINT and CyberSecurity**
+Opensource Intelligence and Cyber Security we find extremely interesting. Not just can it be used in Reconnaissance in red teaming in corporate level roles. It plays a crucial role in helping solve some the most horrific crimes in the world and is great weapon in human trafficking cases. It is fantastic during war time, as we can learn from the war in Ukraine. Even used in Close Protection Units, Police forces, hobbyist in this space. It is also a weapon that can be implemented against miss-information. Many law firm's can implement OSINT Specialist in helping to solve financial crime, hacking crime, proving the innocence in cases where individuals have been attacked in smearing cases. The list is long
+
+## **Why an AI Home Server**
