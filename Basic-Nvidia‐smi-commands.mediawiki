@@ -1,0 +1,40 @@
+General Information
+    • nvidia-smi: Displays general information about the NVIDIA GPU(s) installed on the system.
+        ◦ Example: nvidia-smi 
+        ◦ Description: This command provides an overview of the NVIDIA GPUs, including their model names, memory sizes, and driver versions. 
+    • watch -n 0.5 nvidia-smi: Monitors the NVIDIA GPU(s) every 0.5 seconds and displays general information about them.
+        ◦ Example: watch -n 0.5 nvidia-smi 
+        ◦ Description: This command monitors the NVIDIA GPU(s) every 0.5 seconds and displays general information about them, including their model names, memory sizes, and driver versions. 
+GPU Status
+    • nvidia-smi -L: Lists all available GPUs on the system.
+        ◦ Example: nvidia-smi -L 
+        ◦ Description: This command displays a list of all available GPUs on the system, along with their UUIDs and memory sizes. 
+    • nvidia-smi -q: Displays detailed information about each GPU's status.
+        ◦ Example: nvidia-smi -q 
+        ◦ Description: This command provides detailed information about each GPU's status, including its power consumption, memory usage, and driver version. 
+Memory
+    • nvidia-smi --query-gpu-memory-info=1: Displays the current memory usage for each GPU.
+        ◦ Example: nvidia-smi --query-gpu-memory-info=1 
+        ◦ Description: This command displays the current memory usage for each GPU, including the amount of memory used and available. 
+    • nvidia-smi --assign-gpu-memory 1024: Assigns a specific amount of memory to a GPU.
+        ◦ Example: nvidia-smi --assign-gpu-memory 1024 
+        ◦ Description: This command assigns a specific amount of memory (in this case, 1024 MB) to a GPU. 
+Power
+    • nvidia-smi -p: Displays the current power consumption for each GPU.
+        ◦ Example: nvidia-smi -p 
+        ◦ Description: This command displays the current power consumption for each GPU, including its wattage and voltage. 
+    • nvidia-smi --set-pstate=passive: Sets the power state of a GPU to passive mode.
+        ◦ Example: nvidia-smi --set-pstate=passive 
+        ◦ Description: This command sets the power state of a GPU to passive mode, which can help reduce power consumption. 
+Temperature
+    • nvidia-smi -t: Displays the current temperature for each GPU.
+        ◦ Example: nvidia-smi -t 
+        ◦ Description: This command displays the current temperature for each GPU, including its core and memory temperatures. 
+Fan Speed
+    • nvidia-smi --query-gpu-fan-speed=1: Displays the current fan speed for each GPU.
+        ◦ Example: nvidia-smi --query-gpu-fan-speed=1 
+        ◦ Description: This command displays the current fan speed for each GPU, including its rotational speed. 
+Driver
+    • nvidia-smi -d: Displays information about the NVIDIA driver version installed on the system.
+        ◦ Example: nvidia-smi -d 
+        ◦ Description: This command provides information about the NVIDIA driver version installed on the system, including its version number and build date.
