@@ -1,7 +1,8 @@
 To install SearXNG on a Raspberry Pi 4 with 4GB RAM, you'll need to follow these steps:
 
 ** *Prerequisites:*
-1.Install the latest 64-bit version of Raspberry Pi OS (previously called Raspbian) on your Raspberry Pi 4. You can download it from the official website: [https://www.raspberrypi.com/software/operating-systems/[1](https://www.raspberrypi.com/software/operating-systems/%5B1)]
+1.Install the the legacy 64-bit version of Raspberry Pi OS (previously called Raspbian) on your Raspberry Pi 4. You can download it from the official website: [https://www.raspberrypi.com/software/operating-systems/[1](https://www.raspberrypi.com/software/operating-systems/%5B1)]
+Of if you have the Pi Image software you will find it in there. Note SearXNG only run upto Ubuntu 20.04 version. Not higher as yet.
 2.Update and upgrade your system packages:
 
 sudo apt update
